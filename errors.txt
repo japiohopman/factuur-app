@@ -1,0 +1,694 @@
+[{
+	"resource": "/C:/Users/japie/Downloads/factuur-app-voor-koks/components/Dashboard.tsx",
+	"owner": "_generated_diagnostic_collection_name_#1",
+	"code": {
+		"value": "axe/forms",
+		"target": {
+			"$mid": 1,
+			"path": "/rules/axe/4.10/label",
+			"scheme": "https",
+			"authority": "dequeuniversity.com",
+			"query": "application=axeAPI"
+		}
+	},
+	"severity": 8,
+	"message": "Form elements must have labels: Element has no title attribute Element has no placeholder attribute",
+	"source": "Microsoft Edge Tools",
+	"startLineNumber": 397,
+	"startColumn": 24,
+	"endLineNumber": 397,
+	"endColumn": 29,
+	"origin": "extHost2"
+},{
+	"resource": "/C:/Users/japie/Downloads/factuur-app-voor-koks/components/Dashboard.tsx",
+	"owner": "_generated_diagnostic_collection_name_#1",
+	"code": {
+		"value": "axe/forms",
+		"target": {
+			"$mid": 1,
+			"path": "/rules/axe/4.10/label",
+			"scheme": "https",
+			"authority": "dequeuniversity.com",
+			"query": "application=axeAPI"
+		}
+	},
+	"severity": 8,
+	"message": "Form elements must have labels: Element has no title attribute Element has no placeholder attribute",
+	"source": "Microsoft Edge Tools",
+	"startLineNumber": 401,
+	"startColumn": 24,
+	"endLineNumber": 401,
+	"endColumn": 29,
+	"origin": "extHost2"
+},{
+	"resource": "/C:/Users/japie/Downloads/factuur-app-voor-koks/components/Dashboard.tsx",
+	"owner": "_generated_diagnostic_collection_name_#1",
+	"code": {
+		"value": "no-inline-styles",
+		"target": {
+			"$mid": 1,
+			"path": "/docs/user-guide/hints/hint-no-inline-styles/",
+			"scheme": "https",
+			"authority": "webhint.io"
+		}
+	},
+	"severity": 4,
+	"message": "CSS inline styles should not be used, move styles to an external CSS file",
+	"source": "Microsoft Edge Tools",
+	"startLineNumber": 342,
+	"startColumn": 10,
+	"endLineNumber": 342,
+	"endColumn": 13,
+	"origin": "extHost2"
+},{
+	"resource": "/C:/Users/japie/Downloads/factuur-app-voor-koks/components/Dashboard.tsx",
+	"owner": "_generated_diagnostic_collection_name_#1",
+	"code": {
+		"value": "no-inline-styles",
+		"target": {
+			"$mid": 1,
+			"path": "/docs/user-guide/hints/hint-no-inline-styles/",
+			"scheme": "https",
+			"authority": "webhint.io"
+		}
+	},
+	"severity": 4,
+	"message": "CSS inline styles should not be used, move styles to an external CSS file",
+	"source": "Microsoft Edge Tools",
+	"startLineNumber": 362,
+	"startColumn": 16,
+	"endLineNumber": 362,
+	"endColumn": 19,
+	"origin": "extHost2"
+}]
+
+[{
+	"resource": "/c:/Users/japie/Downloads/factuur-app-voor-koks/components/Management.tsx",
+	"owner": "_generated_diagnostic_collection_name_#1",
+	"code": {
+		"value": "axe/forms",
+		"target": {
+			"$mid": 1,
+			"path": "/rules/axe/4.10/label",
+			"scheme": "https",
+			"authority": "dequeuniversity.com",
+			"query": "application=axeAPI"
+		}
+	},
+	"severity": 8,
+	"message": "Form elements must have labels: Element has no title attribute Element has no placeholder attribute",
+	"source": "Microsoft Edge Tools",
+	"startLineNumber": 532,
+	"startColumn": 16,
+	"endLineNumber": 532,
+	"endColumn": 21,
+	"origin": "extHost2"
+},{
+	"resource": "/c:/Users/japie/Downloads/factuur-app-voor-koks/components/Management.tsx",
+	"owner": "_generated_diagnostic_collection_name_#1",
+	"code": {
+		"value": "axe/forms",
+		"target": {
+			"$mid": 1,
+			"path": "/rules/axe/4.10/select-name",
+			"scheme": "https",
+			"authority": "dequeuniversity.com",
+			"query": "application=axeAPI"
+		}
+	},
+	"severity": 8,
+	"message": "Select element must have an accessible name: Element has no title attribute",
+	"source": "Microsoft Edge Tools",
+	"startLineNumber": 536,
+	"startColumn": 16,
+	"endLineNumber": 536,
+	"endColumn": 22,
+	"origin": "extHost2"
+},{
+	"resource": "/c:/Users/japie/Downloads/factuur-app-voor-koks/components/Management.tsx",
+	"owner": "_generated_diagnostic_collection_name_#1",
+	"code": {
+		"value": "axe/forms",
+		"target": {
+			"$mid": 1,
+			"path": "/rules/axe/4.10/label",
+			"scheme": "https",
+			"authority": "dequeuniversity.com",
+			"query": "application=axeAPI"
+		}
+	},
+	"severity": 8,
+	"message": "Form elements must have labels: Element has no title attribute Element has no placeholder attribute",
+	"source": "Microsoft Edge Tools",
+	"startLineNumber": 544,
+	"startColumn": 18,
+	"endLineNumber": 544,
+	"endColumn": 23,
+	"origin": "extHost2"
+},{
+	"resource": "/c:/Users/japie/Downloads/factuur-app-voor-koks/components/Management.tsx",
+	"owner": "_generated_diagnostic_collection_name_#1",
+	"code": {
+		"value": "axe/forms",
+		"target": {
+			"$mid": 1,
+			"path": "/rules/axe/4.10/label",
+			"scheme": "https",
+			"authority": "dequeuniversity.com",
+			"query": "application=axeAPI"
+		}
+	},
+	"severity": 8,
+	"message": "Form elements must have labels: Element has no title attribute Element has no placeholder attribute",
+	"source": "Microsoft Edge Tools",
+	"startLineNumber": 548,
+	"startColumn": 18,
+	"endLineNumber": 548,
+	"endColumn": 23,
+	"origin": "extHost2"
+},{
+	"resource": "/c:/Users/japie/Downloads/factuur-app-voor-koks/components/Management.tsx",
+	"owner": "_generated_diagnostic_collection_name_#1",
+	"code": {
+		"value": "axe/forms",
+		"target": {
+			"$mid": 1,
+			"path": "/rules/axe/4.10/label",
+			"scheme": "https",
+			"authority": "dequeuniversity.com",
+			"query": "application=axeAPI"
+		}
+	},
+	"severity": 8,
+	"message": "Form elements must have labels: Element has no title attribute Element has no placeholder attribute",
+	"source": "Microsoft Edge Tools",
+	"startLineNumber": 553,
+	"startColumn": 16,
+	"endLineNumber": 553,
+	"endColumn": 21,
+	"origin": "extHost2"
+},{
+	"resource": "/c:/Users/japie/Downloads/factuur-app-voor-koks/components/Management.tsx",
+	"owner": "_generated_diagnostic_collection_name_#1",
+	"code": {
+		"value": "axe/forms",
+		"target": {
+			"$mid": 1,
+			"path": "/rules/axe/4.10/label",
+			"scheme": "https",
+			"authority": "dequeuniversity.com",
+			"query": "application=axeAPI"
+		}
+	},
+	"severity": 8,
+	"message": "Form elements must have labels: Element has no title attribute Element has no placeholder attribute",
+	"source": "Microsoft Edge Tools",
+	"startLineNumber": 557,
+	"startColumn": 16,
+	"endLineNumber": 557,
+	"endColumn": 21,
+	"origin": "extHost2"
+},{
+	"resource": "/c:/Users/japie/Downloads/factuur-app-voor-koks/components/Management.tsx",
+	"owner": "_generated_diagnostic_collection_name_#1",
+	"code": {
+		"value": "axe/forms",
+		"target": {
+			"$mid": 1,
+			"path": "/rules/axe/4.10/label",
+			"scheme": "https",
+			"authority": "dequeuniversity.com",
+			"query": "application=axeAPI"
+		}
+	},
+	"severity": 8,
+	"message": "Form elements must have labels: Element has no title attribute Element has no placeholder attribute",
+	"source": "Microsoft Edge Tools",
+	"startLineNumber": 562,
+	"startColumn": 18,
+	"endLineNumber": 562,
+	"endColumn": 23,
+	"origin": "extHost2"
+},{
+	"resource": "/c:/Users/japie/Downloads/factuur-app-voor-koks/components/Management.tsx",
+	"owner": "_generated_diagnostic_collection_name_#1",
+	"code": {
+		"value": "axe/forms",
+		"target": {
+			"$mid": 1,
+			"path": "/rules/axe/4.10/select-name",
+			"scheme": "https",
+			"authority": "dequeuniversity.com",
+			"query": "application=axeAPI"
+		}
+	},
+	"severity": 8,
+	"message": "Select element must have an accessible name: Element has no title attribute",
+	"source": "Microsoft Edge Tools",
+	"startLineNumber": 566,
+	"startColumn": 18,
+	"endLineNumber": 566,
+	"endColumn": 24,
+	"origin": "extHost2"
+},{
+	"resource": "/c:/Users/japie/Downloads/factuur-app-voor-koks/components/Management.tsx",
+	"owner": "_generated_diagnostic_collection_name_#1",
+	"code": {
+		"value": "axe/forms",
+		"target": {
+			"$mid": 1,
+			"path": "/rules/axe/4.10/label",
+			"scheme": "https",
+			"authority": "dequeuniversity.com",
+			"query": "application=axeAPI"
+		}
+	},
+	"severity": 8,
+	"message": "Form elements must have labels: Element has no title attribute Element has no placeholder attribute",
+	"source": "Microsoft Edge Tools",
+	"startLineNumber": 701,
+	"startColumn": 30,
+	"endLineNumber": 701,
+	"endColumn": 35,
+	"origin": "extHost2"
+},{
+	"resource": "/c:/Users/japie/Downloads/factuur-app-voor-koks/components/Management.tsx",
+	"owner": "_generated_diagnostic_collection_name_#1",
+	"code": {
+		"value": "axe/forms",
+		"target": {
+			"$mid": 1,
+			"path": "/rules/axe/4.10/select-name",
+			"scheme": "https",
+			"authority": "dequeuniversity.com",
+			"query": "application=axeAPI"
+		}
+	},
+	"severity": 8,
+	"message": "Select element must have an accessible name: Element has no title attribute",
+	"source": "Microsoft Edge Tools",
+	"startLineNumber": 705,
+	"startColumn": 30,
+	"endLineNumber": 705,
+	"endColumn": 36,
+	"origin": "extHost2"
+},{
+	"resource": "/c:/Users/japie/Downloads/factuur-app-voor-koks/components/Management.tsx",
+	"owner": "_generated_diagnostic_collection_name_#1",
+	"code": {
+		"value": "axe/forms",
+		"target": {
+			"$mid": 1,
+			"path": "/rules/axe/4.10/select-name",
+			"scheme": "https",
+			"authority": "dequeuniversity.com",
+			"query": "application=axeAPI"
+		}
+	},
+	"severity": 8,
+	"message": "Select element must have an accessible name: Element has no title attribute",
+	"source": "Microsoft Edge Tools",
+	"startLineNumber": 712,
+	"startColumn": 30,
+	"endLineNumber": 712,
+	"endColumn": 36,
+	"origin": "extHost2"
+},{
+	"resource": "/c:/Users/japie/Downloads/factuur-app-voor-koks/components/Management.tsx",
+	"owner": "_generated_diagnostic_collection_name_#1",
+	"code": {
+		"value": "axe/forms",
+		"target": {
+			"$mid": 1,
+			"path": "/rules/axe/4.10/label",
+			"scheme": "https",
+			"authority": "dequeuniversity.com",
+			"query": "application=axeAPI"
+		}
+	},
+	"severity": 8,
+	"message": "Form elements must have labels: Element has no title attribute Element has no placeholder attribute",
+	"source": "Microsoft Edge Tools",
+	"startLineNumber": 719,
+	"startColumn": 30,
+	"endLineNumber": 719,
+	"endColumn": 35,
+	"origin": "extHost2"
+},{
+	"resource": "/c:/Users/japie/Downloads/factuur-app-voor-koks/components/Management.tsx",
+	"owner": "_generated_diagnostic_collection_name_#1",
+	"code": {
+		"value": "axe/forms",
+		"target": {
+			"$mid": 1,
+			"path": "/rules/axe/4.10/label",
+			"scheme": "https",
+			"authority": "dequeuniversity.com",
+			"query": "application=axeAPI"
+		}
+	},
+	"severity": 8,
+	"message": "Form elements must have labels: Element has no title attribute Element has no placeholder attribute",
+	"source": "Microsoft Edge Tools",
+	"startLineNumber": 724,
+	"startColumn": 34,
+	"endLineNumber": 724,
+	"endColumn": 39,
+	"origin": "extHost2"
+},{
+	"resource": "/c:/Users/japie/Downloads/factuur-app-voor-koks/components/Management.tsx",
+	"owner": "_generated_diagnostic_collection_name_#1",
+	"code": {
+		"value": "axe/forms",
+		"target": {
+			"$mid": 1,
+			"path": "/rules/axe/4.10/select-name",
+			"scheme": "https",
+			"authority": "dequeuniversity.com",
+			"query": "application=axeAPI"
+		}
+	},
+	"severity": 8,
+	"message": "Select element must have an accessible name: Element has no title attribute",
+	"source": "Microsoft Edge Tools",
+	"startLineNumber": 728,
+	"startColumn": 34,
+	"endLineNumber": 728,
+	"endColumn": 40,
+	"origin": "extHost2"
+},{
+	"resource": "/c:/Users/japie/Downloads/factuur-app-voor-koks/components/Management.tsx",
+	"owner": "_generated_diagnostic_collection_name_#1",
+	"code": {
+		"value": "axe/forms",
+		"target": {
+			"$mid": 1,
+			"path": "/rules/axe/4.10/label",
+			"scheme": "https",
+			"authority": "dequeuniversity.com",
+			"query": "application=axeAPI"
+		}
+	},
+	"severity": 8,
+	"message": "Form elements must have labels: Element has no title attribute Element has no placeholder attribute",
+	"source": "Microsoft Edge Tools",
+	"startLineNumber": 737,
+	"startColumn": 30,
+	"endLineNumber": 737,
+	"endColumn": 35,
+	"origin": "extHost2"
+},{
+	"resource": "/c:/Users/japie/Downloads/factuur-app-voor-koks/components/Management.tsx",
+	"owner": "_generated_diagnostic_collection_name_#1",
+	"code": {
+		"value": "axe/forms",
+		"target": {
+			"$mid": 1,
+			"path": "/rules/axe/4.10/label",
+			"scheme": "https",
+			"authority": "dequeuniversity.com",
+			"query": "application=axeAPI"
+		}
+	},
+	"severity": 8,
+	"message": "Form elements must have labels: Element has no title attribute Element has no placeholder attribute",
+	"source": "Microsoft Edge Tools",
+	"startLineNumber": 874,
+	"startColumn": 22,
+	"endLineNumber": 874,
+	"endColumn": 27,
+	"origin": "extHost2"
+},{
+	"resource": "/c:/Users/japie/Downloads/factuur-app-voor-koks/components/Management.tsx",
+	"owner": "_generated_diagnostic_collection_name_#1",
+	"code": {
+		"value": "axe/forms",
+		"target": {
+			"$mid": 1,
+			"path": "/rules/axe/4.10/label",
+			"scheme": "https",
+			"authority": "dequeuniversity.com",
+			"query": "application=axeAPI"
+		}
+	},
+	"severity": 8,
+	"message": "Form elements must have labels: Element has no title attribute Element has no placeholder attribute",
+	"source": "Microsoft Edge Tools",
+	"startLineNumber": 879,
+	"startColumn": 26,
+	"endLineNumber": 879,
+	"endColumn": 31,
+	"origin": "extHost2"
+},{
+	"resource": "/c:/Users/japie/Downloads/factuur-app-voor-koks/components/Management.tsx",
+	"owner": "_generated_diagnostic_collection_name_#1",
+	"code": {
+		"value": "axe/forms",
+		"target": {
+			"$mid": 1,
+			"path": "/rules/axe/4.10/label",
+			"scheme": "https",
+			"authority": "dequeuniversity.com",
+			"query": "application=axeAPI"
+		}
+	},
+	"severity": 8,
+	"message": "Form elements must have labels: Element has no title attribute Element has no placeholder attribute",
+	"source": "Microsoft Edge Tools",
+	"startLineNumber": 883,
+	"startColumn": 26,
+	"endLineNumber": 883,
+	"endColumn": 31,
+	"origin": "extHost2"
+},{
+	"resource": "/c:/Users/japie/Downloads/factuur-app-voor-koks/components/Management.tsx",
+	"owner": "_generated_diagnostic_collection_name_#1",
+	"code": {
+		"value": "axe/forms",
+		"target": {
+			"$mid": 1,
+			"path": "/rules/axe/4.10/label",
+			"scheme": "https",
+			"authority": "dequeuniversity.com",
+			"query": "application=axeAPI"
+		}
+	},
+	"severity": 8,
+	"message": "Form elements must have labels: Element has no title attribute Element has no placeholder attribute",
+	"source": "Microsoft Edge Tools",
+	"startLineNumber": 888,
+	"startColumn": 22,
+	"endLineNumber": 888,
+	"endColumn": 27,
+	"origin": "extHost2"
+},{
+	"resource": "/c:/Users/japie/Downloads/factuur-app-voor-koks/components/Management.tsx",
+	"owner": "_generated_diagnostic_collection_name_#1",
+	"code": {
+		"value": "axe/forms",
+		"target": {
+			"$mid": 1,
+			"path": "/rules/axe/4.10/label",
+			"scheme": "https",
+			"authority": "dequeuniversity.com",
+			"query": "application=axeAPI"
+		}
+	},
+	"severity": 8,
+	"message": "Form elements must have labels: Element has no title attribute Element has no placeholder attribute",
+	"source": "Microsoft Edge Tools",
+	"startLineNumber": 892,
+	"startColumn": 22,
+	"endLineNumber": 892,
+	"endColumn": 27,
+	"origin": "extHost2"
+},{
+	"resource": "/c:/Users/japie/Downloads/factuur-app-voor-koks/components/Management.tsx",
+	"owner": "_generated_diagnostic_collection_name_#1",
+	"code": {
+		"value": "axe/forms",
+		"target": {
+			"$mid": 1,
+			"path": "/rules/axe/4.10/label",
+			"scheme": "https",
+			"authority": "dequeuniversity.com",
+			"query": "application=axeAPI"
+		}
+	},
+	"severity": 8,
+	"message": "Form elements must have labels: Element has no title attribute Element has no placeholder attribute",
+	"source": "Microsoft Edge Tools",
+	"startLineNumber": 897,
+	"startColumn": 26,
+	"endLineNumber": 897,
+	"endColumn": 31,
+	"origin": "extHost2"
+},{
+	"resource": "/c:/Users/japie/Downloads/factuur-app-voor-koks/components/Management.tsx",
+	"owner": "_generated_diagnostic_collection_name_#1",
+	"code": {
+		"value": "axe/forms",
+		"target": {
+			"$mid": 1,
+			"path": "/rules/axe/4.10/select-name",
+			"scheme": "https",
+			"authority": "dequeuniversity.com",
+			"query": "application=axeAPI"
+		}
+	},
+	"severity": 8,
+	"message": "Select element must have an accessible name: Element has no title attribute",
+	"source": "Microsoft Edge Tools",
+	"startLineNumber": 901,
+	"startColumn": 26,
+	"endLineNumber": 901,
+	"endColumn": 32,
+	"origin": "extHost2"
+},{
+	"resource": "/c:/Users/japie/Downloads/factuur-app-voor-koks/components/Management.tsx",
+	"owner": "_generated_diagnostic_collection_name_#1",
+	"code": {
+		"value": "axe/forms",
+		"target": {
+			"$mid": 1,
+			"path": "/rules/axe/4.10/label",
+			"scheme": "https",
+			"authority": "dequeuniversity.com",
+			"query": "application=axeAPI"
+		}
+	},
+	"severity": 8,
+	"message": "Form elements must have labels: Element has no title attribute Element has no placeholder attribute",
+	"source": "Microsoft Edge Tools",
+	"startLineNumber": 936,
+	"startColumn": 22,
+	"endLineNumber": 936,
+	"endColumn": 27,
+	"origin": "extHost2"
+},{
+	"resource": "/c:/Users/japie/Downloads/factuur-app-voor-koks/components/Management.tsx",
+	"owner": "_generated_diagnostic_collection_name_#1",
+	"code": {
+		"value": "axe/forms",
+		"target": {
+			"$mid": 1,
+			"path": "/rules/axe/4.10/label",
+			"scheme": "https",
+			"authority": "dequeuniversity.com",
+			"query": "application=axeAPI"
+		}
+	},
+	"severity": 8,
+	"message": "Form elements must have labels: Element has no title attribute Element has no placeholder attribute",
+	"source": "Microsoft Edge Tools",
+	"startLineNumber": 940,
+	"startColumn": 22,
+	"endLineNumber": 940,
+	"endColumn": 27,
+	"origin": "extHost2"
+},{
+	"resource": "/c:/Users/japie/Downloads/factuur-app-voor-koks/components/Management.tsx",
+	"owner": "_generated_diagnostic_collection_name_#1",
+	"code": {
+		"value": "axe/forms",
+		"target": {
+			"$mid": 1,
+			"path": "/rules/axe/4.10/label",
+			"scheme": "https",
+			"authority": "dequeuniversity.com",
+			"query": "application=axeAPI"
+		}
+	},
+	"severity": 8,
+	"message": "Form elements must have labels: Element has no title attribute Element has no placeholder attribute",
+	"source": "Microsoft Edge Tools",
+	"startLineNumber": 945,
+	"startColumn": 26,
+	"endLineNumber": 945,
+	"endColumn": 31,
+	"origin": "extHost2"
+},{
+	"resource": "/c:/Users/japie/Downloads/factuur-app-voor-koks/components/Management.tsx",
+	"owner": "_generated_diagnostic_collection_name_#1",
+	"code": {
+		"value": "axe/forms",
+		"target": {
+			"$mid": 1,
+			"path": "/rules/axe/4.10/select-name",
+			"scheme": "https",
+			"authority": "dequeuniversity.com",
+			"query": "application=axeAPI"
+		}
+	},
+	"severity": 8,
+	"message": "Select element must have an accessible name: Element has no title attribute",
+	"source": "Microsoft Edge Tools",
+	"startLineNumber": 949,
+	"startColumn": 26,
+	"endLineNumber": 949,
+	"endColumn": 32,
+	"origin": "extHost2"
+},{
+	"resource": "/c:/Users/japie/Downloads/factuur-app-voor-koks/components/Management.tsx",
+	"owner": "_generated_diagnostic_collection_name_#1",
+	"code": {
+		"value": "axe/forms",
+		"target": {
+			"$mid": 1,
+			"path": "/rules/axe/4.10/select-name",
+			"scheme": "https",
+			"authority": "dequeuniversity.com",
+			"query": "application=axeAPI"
+		}
+	},
+	"severity": 8,
+	"message": "Select element must have an accessible name: Element has no title attribute",
+	"source": "Microsoft Edge Tools",
+	"startLineNumber": 1056,
+	"startColumn": 18,
+	"endLineNumber": 1056,
+	"endColumn": 24,
+	"origin": "extHost2"
+},{
+	"resource": "/c:/Users/japie/Downloads/factuur-app-voor-koks/components/Management.tsx",
+	"owner": "_generated_diagnostic_collection_name_#1",
+	"code": {
+		"value": "axe/forms",
+		"target": {
+			"$mid": 1,
+			"path": "/rules/axe/4.10/label",
+			"scheme": "https",
+			"authority": "dequeuniversity.com",
+			"query": "application=axeAPI"
+		}
+	},
+	"severity": 8,
+	"message": "Form elements must have labels: Element has no title attribute Element has no placeholder attribute",
+	"source": "Microsoft Edge Tools",
+	"startLineNumber": 1074,
+	"startColumn": 22,
+	"endLineNumber": 1074,
+	"endColumn": 27,
+	"origin": "extHost2"
+},{
+	"resource": "/c:/Users/japie/Downloads/factuur-app-voor-koks/components/Management.tsx",
+	"owner": "_generated_diagnostic_collection_name_#1",
+	"code": {
+		"value": "axe/forms",
+		"target": {
+			"$mid": 1,
+			"path": "/rules/axe/4.10/label",
+			"scheme": "https",
+			"authority": "dequeuniversity.com",
+			"query": "application=axeAPI"
+		}
+	},
+	"severity": 8,
+	"message": "Form elements must have labels: Element has no title attribute Element has no placeholder attribute",
+	"source": "Microsoft Edge Tools",
+	"startLineNumber": 1078,
+	"startColumn": 22,
+	"endLineNumber": 1078,
+	"endColumn": 27,
+	"origin": "extHost2"
+}]

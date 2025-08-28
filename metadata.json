@@ -1,0 +1,5 @@
+{
+  "name": "Factuur App voor Koks",
+  "description": "Een simpele, snelle factuur-app waarmee je als kok uren kan registreren, tarieven en btw kunt kiezen, en automatisch facturen kunt genereren en exporteren als PDF.",
+  "requestFramePermissions": []
+}
